@@ -56,7 +56,7 @@ Building a real estate app requires robust data. Here are the best APIs for retr
 * [Mashvisor API](https://www.mashvisor.com/api) - Deep analytics specifically tailored for short-term rentals (Airbnb/VRBO) vs traditional long-term rentals.
 * [HouseCanary](https://www.housecanary.com/) - Advanced AVMs and predictive analytics for institutional investors.
 * [Superhighway](https://superhighway.walls.sh/guides/proptech-research-agent) - Live web search API for building Python agents that research PropTech markets, CRE platform landscapes (Yardi/MRI/RealPage/AppFolio), smart building tech, and real estate fintech. Pay-per-call with USDC via x402 — no signup required.
-* [DC Hub](https://dchub.cloud) - The live data layer for data-center site selection. Its Data Center Power Index (DCPI) is a daily score of where data centers can get grid power, across 300+ markets. REST API plus a remote MCP server (`https://dchub.cloud/mcp`) for AI agents; free tier available.
+* [DC Hub](https://dchub.cloud) - Orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI), a daily score of where data centers can get grid power across 300+ markets. REST API plus a remote MCP server (`https://dchub.cloud/mcp`) for AI agents; DCHUB_API_KEY is optional.
 * [LLCDrop](https://llcdrop.com) - Florida business filings and owner lookup, including Florida Department of Revenue property records; free search, with a paid API and MCP server.
 
 * [Zornade MCP](https://mcp.zornade.com) - Italian cadastral, geospatial and real-estate data (geocoding, parcel profiles, risk, solar, valuations) as MCP tools for AI assistants. Free API key, open source (MIT).
@@ -71,6 +71,7 @@ For data scientists looking to train machine learning models or analyze macro-ec
 * [Redfin Data Center](https://www.redfin.com/news/data-center/) - Incredible macro-level housing market data tracking migration patterns and bidding war rates.
 * [Real Estate Syndication Software Pricing Dataset](https://creassets.com/resources/syndication-software-pricing) - Dated, open (CC BY 4.0) table of published prices for syndication and investor-portal platforms, with a CSV download. Maintained by CRE Assets, the maker of one of the products listed.
 * [US Real Estate Listing Photo Data](https://www.october-ai.com/data) - Open (CC BY 4.0) datasets from published price lists and rulebooks: real estate photography prices from 154 photographers in 24 US metros, real estate video and vacation rental photography prices, virtual staging prices, photo rules at 22 MLSs and photo requirements of 11 listing platforms. CSV/JSON on [GitHub](https://github.com/October-ai-jpg/listing-photo-data) with a DOI archive on Zenodo. Maintained by October, a listing photo app.
+* [Landlord Software Cost Study](https://landlordbench.com/data/landlord-software-cost) - Dated, open (CC BY 4.0) monthly table of what 57 property management tools cost at 25 rental units, read from each vendor's pricing page, with tenant-paid fees named. Maintained by Landlord Bench.
 
 ### 🏢 Property Management Software (PMS)
 
